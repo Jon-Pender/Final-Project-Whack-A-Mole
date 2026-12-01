@@ -18,5 +18,6 @@ Challenges implemented:
 
 Built in Kotlin for Android 7.0 using Android Studio Qauil 4 2026.1.4 for Android 7.0. Tested on the built-in emulator.
 
+<img width="367" height="781" alt="Screenshot 2026-11-30 215924" src="https://github.com/user-attachments/assets/2c6a1aeb-9928-4526-88f5-3cb42b9623dd" />
+
 <img width="965" height="465" alt="Screenshot 2026-11-30 205648" src="https://github.com/user-attachments/assets/bb15a612-4f18-48fa-b810-250ac1a8021a" />
-<img width="356" height="757" alt="Screenshot 2026-11-30 205717" src="https://github.com/user-attachments/assets/5ac5e911-bffb-497f-9952-faf07cedda9a" />
