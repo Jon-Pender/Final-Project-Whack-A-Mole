@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Whack-A-Mole</string>
+    <string name="score_label">Score: 0</string>
+    <string name="time_label">Time: 30</string>
+    <string name="score_format">Score: %1$d</string>
+    <string name="time_format">Time: %1$d</string>
+    <string name="start">Start</string>
+    <string name="play_again">Play Again</string>
+    <string name="game_over">Game over! Final score: %1$d</string>
+    <string name="name_hint">Your name</string>
+    <string name="default_name">Player</string>
+    <string name="results_summary">Time\'s up! You scored %1$d points!</string>
+    <string name="save_score">Save Score</string>
+    <string name="leaderboard_title">Leaderboard</string>
+    <string name="leaderboard_row">%1$d. %2$s: %3$d</string>
+    <string name="share">Share Score</string>
+    <string name="share_text">%1$s scored %2$d in Whack-A-Mole! Can you beat it?</string>
+    <string name="share_chooser">Share your score</string>
+    <string name="restart">Restart</string>
+</resources>
